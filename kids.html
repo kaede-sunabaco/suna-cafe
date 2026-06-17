@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>子ども向けメニュー | SUNA CAFE</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Yu Mincho", "Yu Gothic", serif;
+  background: #f8efe3;
+  color: #2f2118;
+  line-height: 1.8;
+}
+
+header {
+  background: #fff7eb;
+  border-bottom: 1px solid #d9c6ad;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+header a {
+  color: #2f2118;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.42), rgba(0,0,0,0.22)),
+    url("https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 12px;
+  letter-spacing: 4px;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 24px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.kids-card {
+  background: #fffaf3;
+  border: 1px solid #decbb7;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(80,50,20,0.10);
+}
+
+.kids-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.kids-card-content {
+  padding: 22px;
+}
+
+.kids-card h2 {
+  font-size: 20px;
+  color: #5b351f;
+  margin: 0 0 10px;
+}
+
+.kids-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.price {
+  color: #9a5b2f;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.back {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.back a {
+  display: inline-block;
+  background: #5b351f;
+  color: white;
+  text-decoration: none;
+  padding: 12px 42px;
+  border-radius: 6px;
+}
+
+footer {
+  background: #4a2b18;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 900px) {
+  .menu-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+    text-align: center;
+  }
+
+  header a {
+    display: inline-block;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SUNA CAFE</div>
+  <a href="index.html">TOPへ戻る</a>
+</header>
+
+<div class="hero">
+  <h1>KIDS MENU</h1>
+  <p>お子さまにも食べやすい、やさしい喫茶メニュー</p>
+</div>
+
+<main>
+  <h2 class="section-title">子ども向けメニュー</h2>
+
+  <div class="menu-list">
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80" alt="お子さまジュース">
+      <div class="kids-card-content">
+        <h2>お子さまジュース</h2>
+        <p>飲みやすい甘さのジュース。小さなお子さまにもおすすめ。</p>
+        <div class="price">¥300</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=800&q=80" alt="ミニホットケーキ">
+      <div class="kids-card-content">
+        <h2>ミニホットケーキ</h2>
+        <p>ふんわり焼いた小さめサイズのホットケーキです。</p>
+        <div class="price">¥480</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80" alt="キッズトースト">
+      <div class="kids-card-content">
+        <h2>キッズトースト</h2>
+        <p>食べやすいサイズにした、やさしい味のトースト。</p>
+        <div class="price">¥350</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="たまごサンドミニ">
+      <div class="kids-card-content">
+        <h2>たまごサンドミニ</h2>
+        <p>たまごたっぷりのミニサンド。軽食にもぴったり。</p>
+        <div class="price">¥420</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80" alt="チョコバナナトースト">
+      <div class="kids-card-content">
+        <h2>チョコバナナトースト</h2>
+        <p>チョコとバナナを合わせた甘いデザートトースト。</p>
+        <div class="price">¥550</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80" alt="ミニプリン">
+      <div class="kids-card-content">
+        <h2>ミニプリン</h2>
+        <p>なめらかで食べやすい、昔ながらのミニプリン。</p>
+        <div class="price">¥350</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="バニラアイス">
+      <div class="kids-card-content">
+        <h2>バニラアイス</h2>
+        <p>食後にもぴったりな、シンプルなバニラアイス。</p>
+        <div class="price">¥350</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80" alt="クリームソーダミニ">
+      <div class="kids-card-content">
+        <h2>クリームソーダミニ</h2>
+        <p>見た目も楽しい、小さめサイズのクリームソーダ。</p>
+        <div class="price">¥480</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80" alt="オレンジジュース">
+      <div class="kids-card-content">
+        <h2>オレンジジュース</h2>
+        <p>甘酸っぱくて飲みやすい、定番のオレンジジュース。</p>
+        <div class="price">¥350</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=800&q=80" alt="ココアミルク">
+      <div class="kids-card-content">
+        <h2>ココアミルク</h2>
+        <p>ミルクたっぷりでやさしい甘さのココアです。</p>
+        <div class="price">¥420</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80" alt="ミニカレー">
+      <div class="kids-card-content">
+        <h2>ミニカレー</h2>
+        <p>食べやすい量にした、やさしい味わいのカレー。</p>
+        <div class="price">¥580</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1630409351241-e90e7f5e434d?auto=format&fit=crop&w=800&q=80" alt="ミニオムライス">
+      <div class="kids-card-content">
+        <h2>ミニオムライス</h2>
+        <p>ふんわり卵で包んだ、小さめサイズのオムライス。</p>
+        <div class="price">¥620</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80" alt="ポテト">
+      <div class="kids-card-content">
+        <h2>ポテト</h2>
+        <p>つまみやすく食べやすい、人気のフライドポテト。</p>
+        <div class="price">¥400</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=800&q=80" alt="ミニホットドッグ">
+      <div class="kids-card-content">
+        <h2>ミニホットドッグ</h2>
+        <p>小さめサイズで食べやすいホットドッグです。</p>
+        <div class="price">¥450</div>
+      </div>
+    </div>
+
+    <div class="kids-card">
+      <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80" alt="お子さまセット">
+      <div class="kids-card-content">
+        <h2>お子さまセット</h2>
+        <p>ミニプレートとジュースを合わせた、お得なセット。</p>
+        <div class="price">¥800</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="back">
+    <a href="index.html">TOPへ戻る</a>
+  </div>
+</main>
+
+<footer>
+  <p>© SUNA CAFE</p>
+</footer>
+
+</body>
+</html>

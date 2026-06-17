@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドリンクメニュー | SUNA CAFE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Yu Mincho", "Yu Gothic", serif;
+  background: #f8efe3;
+  color: #2f2118;
+  line-height: 1.8;
+}
+
+header {
+  background: #fff7eb;
+  border-bottom: 1px solid #d9c6ad;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+header a {
+  color: #2f2118;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.25)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 12px;
+  letter-spacing: 4px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 0;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 24px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  display: inline-block;
+  width: 80px;
+  height: 1px;
+  background: #8b6b4f;
+  vertical-align: middle;
+  margin: 0 18px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.drink-card {
+  background: #fffaf3;
+  border: 1px solid #decbb7;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(80,50,20,0.10);
+}
+
+.drink-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.drink-card-content {
+  padding: 22px;
+}
+
+.drink-card h2 {
+  font-size: 20px;
+  color: #5b351f;
+  margin: 0 0 10px;
+}
+
+.drink-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.price {
+  color: #9a5b2f;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.back {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.back a {
+  display: inline-block;
+  background: #5b351f;
+  color: white;
+  text-decoration: none;
+  padding: 12px 42px;
+  border-radius: 6px;
+}
+
+footer {
+  background: #4a2b18;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 900px) {
+  .menu-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+    text-align: center;
+  }
+
+  header a {
+    display: inline-block;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .section-title::before,
+  .section-title::after {
+    width: 30px;
+  }
+
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SUNA CAFE</div>
+  <a href="index.html">TOPへ戻る</a>
+</header>
+
+<div class="hero">
+  <h1>DRINK MENU</h1>
+  <p>香り豊かなコーヒーから、昔ながらの喫茶店ドリンクまで</p>
+</div>
+
+<main>
+  <h2 class="section-title">ドリンクメニュー</h2>
+
+  <div class="menu-list">
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="ブレンドコーヒー">
+      <div class="drink-card-content">
+        <h2>ブレンドコーヒー</h2>
+        <p>香りとコクのバランスが良い、SUNA CAFE定番の一杯。</p>
+        <div class="price">¥450</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="アイスコーヒー">
+      <div class="drink-card-content">
+        <h2>アイスコーヒー</h2>
+        <p>すっきり飲みやすい、暑い日にぴったりの冷たいコーヒー。</p>
+        <div class="price">¥480</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80" alt="カフェオレ">
+      <div class="drink-card-content">
+        <h2>カフェオレ</h2>
+        <p>まろやかなミルクとコーヒーのやさしい味わい。</p>
+        <div class="price">¥520</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="アイスカフェオレ">
+      <div class="drink-card-content">
+        <h2>アイスカフェオレ</h2>
+        <p>冷たいミルクで仕上げた、すっきりまろやかな一杯。</p>
+        <div class="price">¥550</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80" alt="紅茶">
+      <div class="drink-card-content">
+        <h2>紅茶</h2>
+        <p>ゆったり過ごしたい時間におすすめの香り高い紅茶。</p>
+        <div class="price">¥450</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=800&q=80" alt="アイスティー">
+      <div class="drink-card-content">
+        <h2>アイスティー</h2>
+        <p>すっきりとした後味の、飲みやすい冷たい紅茶。</p>
+        <div class="price">¥480</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=800&q=80" alt="ココア">
+      <div class="drink-card-content">
+        <h2>ココア</h2>
+        <p>甘くてやさしい味わい。お子さまにも人気のドリンク。</p>
+        <div class="price">¥500</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80" alt="ミルク">
+      <div class="drink-card-content">
+        <h2>ミルク</h2>
+        <p>ほっと落ち着く、シンプルでやさしい味わい。</p>
+        <div class="price">¥400</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80" alt="クリームソーダ">
+      <div class="drink-card-content">
+        <h2>クリームソーダ</h2>
+        <p>メロンソーダにアイスをのせた、昔ながらの人気メニュー。</p>
+        <div class="price">¥650</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1523371054106-bbf80586c38c?auto=format&fit=crop&w=800&q=80" alt="レモンスカッシュ">
+      <div class="drink-card-content">
+        <h2>レモンスカッシュ</h2>
+        <p>さっぱり爽やかな炭酸ドリンク。食後にもおすすめ。</p>
+        <div class="price">¥580</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80" alt="オレンジジュース">
+      <div class="drink-card-content">
+        <h2>オレンジジュース</h2>
+        <p>お子さまから大人まで飲みやすい定番ジュース。</p>
+        <div class="price">¥450</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=800&q=80" alt="メロンソーダ">
+      <div class="drink-card-content">
+        <h2>メロンソーダ</h2>
+        <p>鮮やかな色が楽しい、喫茶店らしい炭酸ドリンク。</p>
+        <div class="price">¥520</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80" alt="ウインナーコーヒー">
+      <div class="drink-card-content">
+        <h2>ウインナーコーヒー</h2>
+        <p>コーヒーにクリームをのせた、少し贅沢な味わい。</p>
+        <div class="price">¥600</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80" alt="抹茶ラテ">
+      <div class="drink-card-content">
+        <h2>抹茶ラテ</h2>
+        <p>抹茶の香りとミルクのまろやかさを楽しめる一杯。</p>
+        <div class="price">¥580</div>
+      </div>
+    </div>
+
+    <div class="drink-card">
+      <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80" alt="季節のおすすめドリンク">
+      <div class="drink-card-content">
+        <h2>季節のおすすめドリンク</h2>
+        <p>季節に合わせて楽しめる、期間限定のおすすめドリンク。</p>
+        <div class="price">¥650</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="back">
+    <a href="index.html">TOPへ戻る</a>
+  </div>
+</main>
+
+<footer>
+  <p>© SUNA CAFE</p>
+</footer>
+
+</body>
+</html>

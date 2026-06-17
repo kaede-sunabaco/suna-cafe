@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>フードメニュー | SUNA CAFE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Yu Mincho", "Yu Gothic", serif;
+  background: #f8efe3;
+  color: #2f2118;
+  line-height: 1.8;
+}
+
+header {
+  background: #fff7eb;
+  border-bottom: 1px solid #d9c6ad;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+header a {
+  color: #2f2118;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.25)),
+    url("https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 12px;
+  letter-spacing: 4px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 0;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 24px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  display: inline-block;
+  width: 80px;
+  height: 1px;
+  background: #8b6b4f;
+  vertical-align: middle;
+  margin: 0 18px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.food-card {
+  background: #fffaf3;
+  border: 1px solid #decbb7;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(80,50,20,0.10);
+}
+
+.food-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.food-card-content {
+  padding: 22px;
+}
+
+.food-card h2 {
+  font-size: 20px;
+  color: #5b351f;
+  margin: 0 0 10px;
+}
+
+.food-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.price {
+  color: #9a5b2f;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.back {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.back a {
+  display: inline-block;
+  background: #5b351f;
+  color: white;
+  text-decoration: none;
+  padding: 12px 42px;
+  border-radius: 6px;
+}
+
+footer {
+  background: #4a2b18;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+@media (max-width: 900px) {
+  .menu-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+    text-align: center;
+  }
+
+  header a {
+    display: inline-block;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .section-title::before,
+  .section-title::after {
+    width: 30px;
+  }
+
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SUNA CAFE</div>
+  <a href="index.html">TOPへ戻る</a>
+</header>
+
+<div class="hero">
+  <h1>FOOD MENU</h1>
+  <p>昔ながらの喫茶店らしい、どこか懐かしいフードメニュー</p>
+</div>
+
+<main>
+  <h2 class="section-title">フードメニュー</h2>
+
+  <div class="menu-list">
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80" alt="厚切りバタートースト">
+      <div class="food-card-content">
+        <h2>厚切りバタートースト</h2>
+        <p>外はサクッと、中はふんわり。朝にもぴったりの定番メニュー。</p>
+        <div class="price">¥450</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="たまごサンド">
+      <div class="food-card-content">
+        <h2>たまごサンド</h2>
+        <p>やさしい味わいのたまごをたっぷり使った人気のサンド。</p>
+        <div class="price">¥600</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=800&q=80" alt="ハムチーズサンド">
+      <div class="food-card-content">
+        <h2>ハムチーズサンド</h2>
+        <p>ハムとチーズの相性が良い、食べやすいサンドイッチ。</p>
+        <div class="price">¥650</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1567234669003-dce7a7a88821?auto=format&fit=crop&w=800&q=80" alt="ツナマヨサンド">
+      <div class="food-card-content">
+        <h2>ツナマヨサンド</h2>
+        <p>ツナとマヨネーズのまろやかな味わいが楽しめます。</p>
+        <div class="price">¥620</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=800&q=80" alt="ミックスサンド">
+      <div class="food-card-content">
+        <h2>ミックスサンド</h2>
+        <p>たまご、ハム、野菜を合わせた昔ながらの喫茶店サンド。</p>
+        <div class="price">¥750</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80" alt="昔ながらのナポリタン">
+      <div class="food-card-content">
+        <h2>昔ながらのナポリタン</h2>
+        <p>ケチャップの香りが懐かしい、喫茶店定番の一皿。</p>
+        <div class="price">¥850</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80" alt="喫茶店のカレーライス">
+      <div class="food-card-content">
+        <h2>喫茶店のカレーライス</h2>
+        <p>じっくり煮込んだ、どこかほっとする味のカレーです。</p>
+        <div class="price">¥900</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1630409351241-e90e7f5e434d?auto=format&fit=crop&w=800&q=80" alt="オムライス">
+      <div class="food-card-content">
+        <h2>オムライス</h2>
+        <p>ふんわり卵で包んだ、昔ながらのケチャップオムライス。</p>
+        <div class="price">¥900</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1603046891744-1f76eb10aec8?auto=format&fit=crop&w=800&q=80" alt="ピザトースト">
+      <div class="food-card-content">
+        <h2>ピザトースト</h2>
+        <p>チーズたっぷり。軽食にもランチにもおすすめです。</p>
+        <div class="price">¥650</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80" alt="小倉トースト">
+      <div class="food-card-content">
+        <h2>小倉トースト</h2>
+        <p>あんことバターの甘じょっぱい組み合わせ。</p>
+        <div class="price">¥550</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80" alt="ハニートースト">
+      <div class="food-card-content">
+        <h2>ハニートースト</h2>
+        <p>はちみつの甘さが広がる、ちょっとしたデザートトースト。</p>
+        <div class="price">¥580</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=800&q=80" alt="ホットドッグ">
+      <div class="food-card-content">
+        <h2>ホットドッグ</h2>
+        <p>パリッとしたソーセージを挟んだ食べごたえのある一品。</p>
+        <div class="price">¥600</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1481070414801-51fd732d7184?auto=format&fit=crop&w=800&q=80" alt="チーズトースト">
+      <div class="food-card-content">
+        <h2>チーズトースト</h2>
+        <p>とろけるチーズをのせて焼き上げたシンプルな人気メニュー。</p>
+        <div class="price">¥520</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=800&q=80" alt="ミートソーススパゲッティ">
+      <div class="food-card-content">
+        <h2>ミートソーススパゲッティ</h2>
+        <p>コクのあるソースが楽しめる、懐かしいスパゲッティ。</p>
+        <div class="price">¥850</div>
+      </div>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80" alt="モーニングセット">
+      <div class="food-card-content">
+        <h2>モーニングセット</h2>
+        <p>トースト、ゆで卵、サラダ、ドリンクの朝限定セット。</p>
+        <div class="price">¥700</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="back">
+    <a href="index.html">TOPへ戻る</a>
+  </div>
+</main>
+
+<footer>
+  <p>© SUNA CAFE</p>
+</footer>
+
+</body>
+</html>
